@@ -49,9 +49,10 @@ const KNOWLEDGE_BASE: ResumeKnowledgeChunk[] = [
     category: 'experience',
     tags: ['alfaTKG', 'Tech Lead', 'Team Leadership', 'Client Delivery', 'Thailand', 'Japan', 'RabbitMQ', 'SQS', 'Query Store'],
     content: `At alfaTKG as Tech Lead (2022 – Present):
-- Architectural & Technical Leadership: Lead cross-functional engineering teams in delivering flagship manufacturing products (JQMS, PTE, AlfaDock) utilizing .NET, Angular, Node.js, and SQL Server.
+- Individual contributor: Apply Clean Architecture in .NET Core, reduce server load with RabbitMQ queues across real-time services, tune SQL Server queries with Query Store and execution plans, and monitor Angular performance to improve load times with lazy loading and UI updates with signals.
+- Technical leadership: Lead cross-functional engineering teams in delivering flagship manufacturing products utilizing .NET, Angular, Node.js, and SQL Server.
 - Delivery & Client Partnership: Lead a five-member engineering team, manage client requests and project priorities, coordinate delivery, and provide on-site client support in Thailand and Japan.
-- AI Agents & Multi-Agent RAG Orchestration: Architected a domain-driven multi-agent ecosystem where specialized agents handle Quotation, Production Scheduling, and Machine IoT Data, coordinated via a central Agent Orchestrator and vector search.
+- AI Agents & Multi-Agent RAG Orchestration: Architected a domain-driven multi-agent ecosystem where specialized agents handle Cost Estimation, Production Scheduling, and Machine IoT Data, coordinated via a central Agent Orchestrator and vector search.
 - Scalable Async Infrastructure: Designed a queue-based processing engine using RabbitMQ, AWS SQS, and containerized .NET Worker Services to decouple heavy drawing/thumbnail workloads from API handlers, enabling independent horizontal scaling.
 - Database & Query Tuning: Optimized enterprise SQL Server instances by analyzing Query Store, execution plans, locking/blocking, and index strategies to resolve severe CPU bottlenecks under high concurrency.
 - Cloud & CI/CD Engineering: Architected AWS deployments using EC2, S3, ELB/ALB, CloudSearch, RDS for SQL Server and MySQL, and WAF with automated GitLab CI/CD pipelines driving multi-tenant IIS deployments.
@@ -61,44 +62,44 @@ const KNOWLEDGE_BASE: ResumeKnowledgeChunk[] = [
     id: 4,
     title: 'Senior Software Engineer at alfaTKG (2018 - 2022)',
     category: 'experience',
-    tags: ['alfaTKG', 'Senior Software Engineer', 'Machine Learning', 'HOG', 'YOLO', 'DecisionTreeRegressor', 'Quotation', 'Sheet Metal'],
+    tags: ['alfaTKG', 'Senior Software Engineer', 'Machine Learning', 'HOG', 'YOLO', 'DecisionTreeRegressor', 'Cost Estimation', 'Sheet Metal'],
     content: `At alfaTKG as Senior Software Engineer (2018 – 2022):
-- Machine Learning for Quote & Cycle Time Prediction: Engineered predictive ML pipelines for sheet metal manufacturing. Extracted visual and spatial features from CAD data using HOG and YOLO-based visual detection, then applied regression approaches including DecisionTreeRegressor to predict quotation pricing and machine process times.
-- Sheet Metal Manufacturing Quotation System: Designed modular quotation calculation engines translating complex fabrication steps (laser cutting, punching, bending, welding) into automated cost estimations and bill of materials (BOM).
-- Products Management Software Architecture: Engineered foundational core modules for AlfaDock and PTE product management platforms, enabling real-time manufacturing tracking and high-throughput transaction management.
+- Machine Learning for Cost & Cycle Time Prediction: Engineered predictive ML pipelines for sheet metal manufacturing. Extracted visual and spatial features from CAD data using HOG and YOLO-based visual detection, then applied regression approaches including DecisionTreeRegressor to predict production costs and machine process times.
+- Sheet Metal Manufacturing Cost Estimation System: Designed modular cost models translating complex fabrication steps (laser cutting, punching, bending, welding) into automated cost estimations and bill of materials (BOM).
+- Products Management Software Architecture: Engineered foundational core modules for manufacturing product management platforms, enabling real-time manufacturing tracking and high-throughput transaction management.
 - Mentorship & Code Quality: Mentored junior engineers, established unit testing and design pattern standards across ASP.NET Core and Angular codebases.`,
   },
   {
     id: 5,
-    title: 'Project: ML Process Time & Quotation Price Prediction Engine',
+    title: 'Project: ML Process Time & Cost Prediction Engine',
     category: 'projects',
-    tags: ['Machine Learning', 'HOG', 'YOLO', 'Computer Vision', 'DecisionTreeRegressor', 'Quotation', 'Process Time'],
-    content: `Machine Learning Project for Sheet Metal Manufacturing Quotation:
-- Goal: Predict accurate quotation prices and machine processing times for custom sheet metal parts based on engineering CAD drawings.
+    tags: ['Machine Learning', 'HOG', 'YOLO', 'Computer Vision', 'DecisionTreeRegressor', 'Cost Estimation', 'Process Time'],
+    content: `Machine Learning Project for Sheet Metal Manufacturing Cost Estimation:
+- Goal: Predict accurate manufacturing costs and machine processing times for custom sheet metal parts based on engineering CAD drawings.
 - Feature Extraction: Implemented computer vision pipelines using HOG and YOLO-based visual detection to extract contour, geometric edge, and spatial complexity features from part drawing images.
 - Regression Modeling: Combined CAD features with tabular manufacturing attributes (material type, thickness, perimeter, cut length) into regression models including DecisionTreeRegressor to forecast machine cycle times and fabrication costs.
-- Business Impact: Reduced quotation preparation time from hours to seconds with high prediction accuracy.`,
+- Business Impact: Reduced estimation time from hours to seconds with high prediction accuracy.`,
   },
   {
     id: 6,
     title: 'Project: Domain AI Agents & Multi-Agent Orchestrator',
     category: 'projects',
-    tags: ['AI Agents', 'Agent Orchestrator', 'RAG', 'Qdrant', 'Quotation Agent', 'Scheduler Agent', 'Machine Data Agent'],
+    tags: ['AI Agents', 'Agent Orchestrator', 'RAG', 'Qdrant', 'Cost Estimation Agent', 'Scheduler Agent', 'Machine Data Agent'],
     content: `Domain AI Agents & Agent Orchestrator Architecture:
 - Domain AI Agents: Engineered dedicated intelligent agents for distinct enterprise workflows:
-  1. Quotation Agent: Analyzes part specifications, materials, and cost matrices.
+  1. Cost Estimation Agent: Analyzes part specifications, materials, and cost matrices.
   2. Production Scheduler Agent: Balances machine capacity, operator shifts, and delivery deadlines.
   3. Machine Data & Telemetry Agent: Monitors IoT sensor signals, cycle counts, and machine state.
 - Agent Orchestration: Central Orchestrator routes incoming user intents to the appropriate specialized agents, aggregates their outputs, and performs Retrieval-Augmented Generation (RAG) using Qdrant vector database.`,
   },
   {
     id: 7,
-    title: 'Project: Products Management Software & Sheet Metal Quotation',
+    title: 'Project: Products Management Software & Sheet Metal Cost Estimation',
     category: 'projects',
-    tags: ['Sheet Metal', 'Products Management', 'AlfaDock', 'JQMS', 'PTE', 'Manufacturing'],
-    content: `Manufacturing Products Management Software & Sheet Metal Quotation Suite:
-- Sheet Metal Quotation Engine: Automated quoting workflow processing multi-part CAD files, nesting calculations, laser cutting paths, and bending sequences.
-- Products Management Suite (JQMS, PTE, AlfaDock): Enterprise systems managing drawing revisions, shop-floor dispatch, quality assurance inspection, and master inventory across multi-tenant environments.`,
+    tags: ['Sheet Metal', 'Products Management', 'Manufacturing'],
+    content: `Manufacturing Products Management Software & Sheet Metal Cost Estimation Suite:
+- Sheet Metal Cost Estimation Engine: Automated quoting workflow processing multi-part CAD files, nesting calculations, laser cutting paths, and bending sequences.
+- Products Management Suite: Enterprise systems managing drawing revisions, shop-floor dispatch, quality assurance inspection, and master inventory across multi-tenant environments.`,
   },
   {
     id: 8,

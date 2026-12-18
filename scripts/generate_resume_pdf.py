@@ -85,7 +85,7 @@ def build():
     story.append(hero)
     story.append(Spacer(1, 2 * mm))
     story.append(paragraph('<b>WhatsApp:</b> <link href="https://wa.me/919042818052" color="#0284C7">+91 9042818052</link> | <link href="mailto:vigneshacme@gmail.com" color="#0284C7">vigneshacme@gmail.com</link>', styles['body']))
-    story += section('Professional Profile', [paragraph('Tech Lead with 12+ years of experience across full-stack web applications, desktop software, and Android development. Leads a five-member team and coordinates client requirements, sprint planning, releases, and delivery. Combines .NET Core, Angular, React, and AWS experience with machine-learning and AI support initiatives. International experience includes client support in Thailand and a three-month assignment in Japan.', styles['body'])], styles)
+    story += section('Professional Profile', [paragraph('Tech Lead with 12+ years of experience across full-stack web applications, desktop software, and Android development. Leads a five-member team and remains an active individual contributor. Coordinates client requirements, sprint planning, releases, and delivery. Combines .NET Core, Angular, React, and AWS experience with machine-learning and AI support initiatives. International experience includes client support in Thailand and a three-month assignment in Japan.', styles['body'])], styles)
     skills = [
         [paragraph('<b>Languages & Frameworks</b><br/>C#, TypeScript, JavaScript, Python, SQL, .NET Core, Web API, EF Core, WCF, WPF, Angular, React, Node.js, Express.js, YARP', styles['skill']), paragraph('<b>Cloud & DevOps</b><br/>AWS EC2, S3, ELB/ALB, CloudSearch, RDS, WAF, Docker, GitLab CI/CD, Firebase, Vercel, IIS, Nginx, Apache, Linux', styles['skill'])],
         [paragraph('<b>Data & Distributed Systems</b><br/>SQL Server, MySQL, SQLite, Oracle, Query Store, Redis, RabbitMQ, AWS SQS, SignalR, WebSockets', styles['skill']), paragraph('<b>AI, ML & Quality</b><br/>Qdrant, RAG, AI Agents, MCP, HOG, YOLO, scikit-learn, DecisionTreeRegressor, Playwright, SOLID, design patterns', styles['skill'])],
@@ -99,19 +99,20 @@ def build():
 
     story += section('Professional Experience', [
         *role('Tech Lead', 'alfaTKG', '2022 - Present', [
-            '<b>Projects:</b> Quote, JQMS, GSQ, PTE, Viewer, and Ticket Tracker. <b>Technologies:</b> Angular, React, .NET Core, Node.js, SQL Server, MySQL, AWS, machine learning, RAG, Qdrant vector database, and LLMs.',
+            '<b>Clean Architecture:</b> Separate business rules from API, database, and infrastructure code in .NET Core applications.',
+            '<b>Server performance:</b> Reduced peak server load by queuing work from multiple real-time services in RabbitMQ for asynchronous processing.',
+            '<b>SQL Server tuning:</b> Used Query Store to identify slow queries, reviewed execution plans, and optimized SQL statements.',
+            '<b>Angular performance:</b> Monitored page load times and improved startup speed with lazy loading. Used Angular signals to limit unnecessary UI updates.',
             '<b>Team leadership:</b> Lead a five-member engineering team, assign responsibilities, track progress, and review code to maintain delivery quality.',
             '<b>Client and project delivery:</b> Work directly with clients and support teams to gather requirements, plan development, and coordinate delivery. Manage sprint plans, release schedules, and deliverable reviews.',
-            '<b>Task management:</b> Develop Ticket Tracker and coordinate issue tracking, task allocation, and team workloads.',
             '<b>On-site client support:</b> Visit client sites in Thailand to support implementation, resolve issues, and keep project delivery aligned with client expectations.',
-            '<b>Machine learning:</b> Train decision-tree regression models on historical data to predict manufacturing process times and quotation costs. Collaborate with the AI team to evaluate deep-learning approaches for model improvement.',
+            '<b>Machine learning:</b> Train decision-tree regression models on historical data to predict manufacturing process times and production costs. Collaborate with the AI team to evaluate deep-learning approaches for model improvement.',
             '<b>AI-assisted support:</b> Support the development of application-specific agents and an agent orchestrator for chat support across multiple applications.',
             '<b>RAG and vector retrieval:</b> Implement retrieval-augmented generation (RAG) workflows by storing and indexing unstructured content in the Qdrant vector database for semantic retrieval.',
             '<b>LLM-powered SQL retrieval:</b> Use large language models (LLMs) to generate SQL queries and retrieve structured data from relational databases.',
             '<b>Test automation:</b> Use Playwright with MCP-enabled workflows to automate testing, reduce manual testing effort and execution time, and improve test quality.',
         ], styles),
         *role('Senior Full-Stack Developer', 'alfaTKG', '2018 - 2022', [
-            '<b>Projects:</b> GPN Scheduler and Inspection. <b>Technologies:</b> Angular, React, .NET Core, Node.js, SQL Server, MySQL, and AWS.',
             '<b>Backend and cloud development:</b> Developed backend APIs and managed AWS EC2, RDS, CloudSearch, Elastic Load Balancing (ELB), and S3 resources.',
             '<b>Application design:</b> Planned Angular components, API controllers, business logic, and SQL table structures to support maintainable application development.',
             '<b>Production support:</b> Investigated and resolved application-server and database issues in production.',
@@ -119,14 +120,14 @@ def build():
             '<b>Team coordination and deployment:</b> Coordinated developers and tracked delivery progress. Developed a shared deployment system for use across projects.',
         ], styles),
         *role('Software Development Engineer', 'alfaTKG', 'Aug 2015 - 2018', [
-            '<b>alfaDOCK:</b> Developed Angular UI features and contributed to .NET Core API development, SQL Server queries, and database access.',
-            '<b>Plugin architecture:</b> Contributed to a design in which the alfaDOCK .NET Core API acted as the master API and other project APIs operated as plugins. Used Observer/subscriber patterns to communicate notifications and actions from the master API to plugins.',
+            '<b>Full-stack development:</b> Developed Angular UI features and contributed to .NET Core API development, SQL Server queries, and database access.',
+            '<b>Plugin architecture:</b> Helped design a .NET Core API that used the Observer pattern to notify plugins of events and actions.',
             '<b>Engineering practices:</b> Applied object-oriented programming and software design principles when developing application features.',
-            '<b>Socket App:</b> Developed a WPF desktop application with SQLite to configure different socket connections and collect data from multiple sources at client sites.',
+            '<b>Desktop data collection:</b> Developed a WPF desktop application with SQLite to configure different socket connections and collect data from multiple sources at client sites.',
         ], styles),
         *role('Software Engineer', 'Sirpi Software Pvt. Ltd.', 'Oct 2013 - Aug 2015', [
-            '<b>SPCAD:</b> Implemented small application features, fixed defects, and worked on C++ wrapper classes for integration with .NET applications. Reported progress and issues to a senior developer.',
-            '<b>Grocery Delivery App (Java):</b> Developed UI features for customer and delivery-agent Android applications, integrated Google Maps, and resolved UI defects.',
+            '<b>.NET integration:</b> Implemented small application features, fixed defects, and worked on C++ wrapper classes for integration with .NET applications. Reported progress and issues to a senior developer.',
+            '<b>Android development (Java):</b> Developed UI features for customer and delivery-agent Android applications, integrated Google Maps, and resolved UI defects.',
             '<b>Android game development:</b> Implemented functions for updating and tracking object positions and contributed to game-loop logic.',
         ], styles),
     ], styles)

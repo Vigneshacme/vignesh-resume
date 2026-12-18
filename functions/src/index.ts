@@ -153,5 +153,5 @@ function generateResumeAnswer(question: string): string {
     return "Vignesh is actively spearheading R&D initiatives integrating AI Agents, Model Context Protocol (MCP), and Retrieval-Augmented Generation (RAG) using Qdrant vector database and LangGraph concepts into enterprise workflows.";
   }
 
-  return "Vignesh Kumar E is a Tech Lead and Solution Architect with 10+ years of experience engineering scalable systems in .NET Core, Angular, Node.js, SQL Server, and AWS. He leads cross-functional teams and is open to international & onsite assignments.";
+  return "Vignesh Kumar E is a Tech Lead and individual contributor with 12+ years of experience engineering scalable systems in .NET Core, Angular, Node.js, SQL Server, and AWS. He leads cross-functional teams and is open to international & onsite assignments.";
 }

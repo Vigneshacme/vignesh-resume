@@ -151,7 +151,7 @@ function generateGeminiReasoning(question, context, history) {
     const conversationContext = history.length
       ? history.map((message) => `${message.role === 'user' ? 'Recruiter' : 'Assistant'}: ${message.content}`).join('\n')
       : 'No earlier messages in this browser session.';
-    const prompt = `You are the AI Career Assistant for Vignesh Kumar Ekambaram, a Tech Lead and Solution Architect with 12+ years of experience.
+    const prompt = `You are the AI Career Assistant for Vignesh Kumar Ekambaram, a Tech Lead and individual contributor with 12+ years of experience.
 Write a concise, natural answer to the recruiter's question using only the verified resume passages below.
 
 VERIFIED RESUME PASSAGES:
@@ -299,13 +299,13 @@ function generateRuleBasedFallback(question) {
     return 'Java is not listed as one of Vignesh\'s verified core skills. His listed languages include C#, TypeScript, JavaScript, SQL, HTML5, and CSS3, with primary backend experience in ASP.NET Core and Node.js.';
   }
   if (q.includes('ml') || q.includes('hog') || q.includes('decision tree') || q.includes('predict') || q.includes('quote')) {
-    return 'Vignesh engineered machine-learning pipelines for sheet metal quotation and process-time prediction. He used HOG feature extraction and YOLO-based visual detection with regression approaches including DecisionTreeRegressor to estimate fabrication costs and machine cycle times.';
+    return 'Vignesh engineered machine-learning pipelines for sheet metal cost estimation and process-time prediction. He used HOG feature extraction and YOLO-based visual detection with regression approaches including DecisionTreeRegressor to estimate fabrication costs and machine cycle times.';
   }
   if (q.includes('agent') || q.includes('orchestrat') || q.includes('rag')) {
-    return 'At alfaTKG, Vignesh architected a domain-specific multi-agent AI ecosystem. Specialized agents handle Quotation calculations, Production Scheduling, and Machine IoT Telemetry data, coordinated by an Agent Orchestrator with Qdrant vector retrieval for real-time enterprise reasoning.';
+    return 'At alfaTKG, Vignesh architected a domain-specific multi-agent AI ecosystem. Specialized agents handle cost estimates, Production Scheduling, and Machine IoT Telemetry data, coordinated by an Agent Orchestrator with Qdrant vector retrieval for real-time enterprise reasoning.';
   }
   if (q.includes('senior') || q.includes('2018')) {
-    return 'From 2018 to 2022, Vignesh served as Senior Software Engineer at alfaTKG. He developed core modules for Products Management software (AlfaDock, PTE, JQMS), engineered ML quoting and process time prediction engines, and spearheaded automated sheet metal quotation workflows.';
+    return 'From 2018 to 2022, Vignesh served as Senior Software Engineer at alfaTKG. He developed core modules for Products Management software, engineered ML quoting and process time prediction engines, and spearheaded automated sheet metal cost estimation workflows.';
   }
   if (q.includes('async') || q.includes('queue') || q.includes('rabbitmq') || q.includes('sqs')) {
     return 'As Tech Lead at alfaTKG, Vignesh architected a high-throughput queue processing engine using RabbitMQ, AWS SQS, and containerized .NET Worker Services, decoupling heavy drawing/thumbnail workloads from API handlers and replacing polling with SignalR/WebSockets for real-time updates.';
@@ -319,5 +319,5 @@ function generateRuleBasedFallback(question) {
   if (q.includes('test') || q.includes('playwright') || q.includes('quality')) {
     return 'Vignesh has strengthened browser-level quality assurance through Playwright automation and MCP-enabled testing workflows, helping improve regression coverage as part of the engineering delivery process.';
   }
-  return 'Vignesh Kumar Ekambaram is a Tech Lead and Solution Architect with 12+ years of experience engineering distributed, high-performance systems in .NET Core, Angular, Node.js, SQL Server, and AWS. He leads a five-member team, manages client delivery, and builds machine-learning and AI/RAG solutions.';
+  return 'Vignesh Kumar Ekambaram is a Tech Lead and individual contributor with 12+ years of experience engineering distributed, high-performance systems in .NET Core, Angular, Node.js, SQL Server, and AWS. He leads a five-member team, manages client delivery, and builds machine-learning and AI/RAG solutions.';
 }
