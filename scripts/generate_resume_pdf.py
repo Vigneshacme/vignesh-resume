@@ -77,7 +77,7 @@ def build():
     }
 
     story = []
-    hero = Table([[paragraph('VIGNESH KUMAR EKAMBARAM', styles['name'])], [paragraph('<b>TECH LEAD</b><br/>Full-Stack Architecture | Client Delivery | Team Leadership', styles['headline'])], [paragraph('Chennai, Tamil Nadu, India  |  12+ years in software development  |  Open to international and on-site assignments', styles['contact'])]], colWidths=[170 * mm])
+    hero = Table([[paragraph('VIGNESH KUMAR EKAMBARAM', styles['name'])], [paragraph('<b>TECH LEAD</b><br/>Full Stack | Client Delivery | Team Leadership', styles['headline'])], [paragraph('Chennai, Tamil Nadu, India  |  12+ years in software development  |  Open to international and on-site assignments', styles['contact'])]], colWidths=[170 * mm])
     hero.setStyle(TableStyle([
         ('BACKGROUND', (0, 0), (-1, -1), NAVY), ('LEFTPADDING', (0, 0), (-1, -1), 8 * mm), ('RIGHTPADDING', (0, 0), (-1, -1), 8 * mm),
         ('TOPPADDING', (0, 0), (-1, 0), 6 * mm), ('BOTTOMPADDING', (0, -1), (-1, -1), 6 * mm), ('BOTTOMPADDING', (0, 0), (-1, 1), 1 * mm),
